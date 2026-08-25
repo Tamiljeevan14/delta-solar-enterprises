@@ -1,0 +1,1068 @@
+/* =========================================
+   SOLAR SAVINGS PAGE
+========================================= */
+
+.solar-savings-page {
+  color: var(--color-navy);
+
+  background: var(--color-white);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.solar-savings-container {
+  width: min(1200px, 90%);
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.solar-savings-hero {
+  padding: 110px 0;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(236, 253, 245, 0.95),
+      rgba(240, 253, 250, 0.75)
+    );
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.solar-savings-hero .solar-savings-container {
+  max-width: 850px;
+}
+
+.solar-savings-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 18px;
+
+  font-size: 0.82rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1.6px;
+
+  color: var(--color-primary-green);
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-hero h1 {
+  margin: 0 0 22px;
+
+  font-size: clamp(2.3rem, 5vw, 4rem);
+
+  line-height: 1.1;
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-hero h1 span {
+  display: block;
+
+  color: var(--color-primary-green);
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-hero p {
+  max-width: 720px;
+
+  margin: 0 auto;
+
+  font-size: 1.05rem;
+
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   COMMON SECTIONS
+========================================= */
+
+.solar-savings-intro,
+.solar-savings-calculator,
+.solar-savings-process {
+  padding: 100px 0;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.solar-savings-intro {
+  background: var(--color-white);
+}
+
+.solar-savings-calculator {
+  background: var(--color-light-bg);
+}
+
+.solar-savings-process {
+  background: var(--color-light-bg);
+}
+
+.solar-savings-section-heading {
+  max-width: 720px;
+
+  margin-bottom: 55px;
+}
+
+.solar-savings-section-tag {
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1.4px;
+
+  color: var(--color-primary-green);
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-section-heading h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+
+  line-height: 1.2;
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-section-heading p {
+  margin: 0;
+
+  font-size: 0.98rem;
+
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.solar-savings-benefits {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+}
+
+.solar-savings-benefit {
+  padding: 32px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.solar-savings-benefit:hover {
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-md);
+}
+
+.solar-savings-benefit > span {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  margin-bottom: 22px;
+
+  border-radius: 50%;
+
+  background: var(--color-light-green);
+
+  color: var(--color-primary-green);
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease,
+    transform 0.3s ease;
+}
+
+.solar-savings-benefit:hover > span {
+  transform: scale(1.08);
+}
+
+.solar-savings-benefit h3 {
+  margin: 0 0 12px;
+
+  font-size: 1.25rem;
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-benefit p {
+  margin: 0;
+
+  font-size: 0.92rem;
+
+  line-height: 1.7;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   CALCULATOR
+========================================= */
+
+.solar-savings-calculator-content {
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.solar-savings-calculator-content h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(2rem, 4vw, 2.8rem);
+
+  line-height: 1.2;
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-calculator-content > p {
+  max-width: 650px;
+
+  margin: 0 auto 40px;
+
+  font-size: 0.98rem;
+
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   CALCULATOR BOX
+========================================= */
+
+.solar-savings-calculator-box {
+  max-width: 850px;
+
+  margin: 0 auto;
+
+  padding: 38px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-md);
+
+  text-align: left;
+
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.calculator-field {
+  margin-bottom: 24px;
+}
+
+.calculator-field label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 0.88rem;
+
+  font-weight: 700;
+
+  color: var(--color-navy);
+
+  transition: color 0.35s ease;
+}
+
+.calculator-field input {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 14px 16px;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: 8px;
+
+  background: var(--color-white);
+
+  color: var(--color-navy);
+
+  font-family: inherit;
+
+  font-size: 0.95rem;
+
+  outline: none;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.calculator-field input:focus {
+  border-color: var(--color-primary-green);
+
+  box-shadow:
+    0 0 0 3px rgba(22, 163, 74, 0.1);
+}
+
+.calculator-field input::placeholder {
+  color: #9ca3af;
+}
+
+
+/* =========================================
+   CALCULATOR RESULTS
+========================================= */
+
+.calculator-results {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 16px;
+
+  margin-top: 30px;
+}
+
+.calculator-result {
+  padding: 22px;
+
+  border-radius: 10px;
+
+  background: var(--color-light-green);
+
+  border: 1px solid var(--color-border);
+
+  text-align: center;
+
+  transition:
+    background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.calculator-result span {
+  display: block;
+
+  margin-bottom: 10px;
+
+  font-size: 0.78rem;
+
+  line-height: 1.4;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+.calculator-result strong {
+  display: block;
+
+  font-size: 1.35rem;
+
+  color: var(--color-primary-green);
+
+  transition: color 0.35s ease;
+}
+
+.calculator-disclaimer {
+  margin: 24px 0 0;
+
+  font-size: 0.78rem;
+
+  line-height: 1.6;
+
+  color: var(--color-text-secondary);
+
+  text-align: center;
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   PROCESS
+========================================= */
+
+.solar-savings-process-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 22px;
+}
+
+.solar-savings-process-grid article {
+  padding: 30px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.solar-savings-process-grid article:hover {
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-md);
+}
+
+.solar-savings-process-grid article > span {
+  display: block;
+
+  margin-bottom: 20px;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  color: var(--color-primary-green);
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-process-grid h3 {
+  margin: 0 0 10px;
+
+  font-size: 1.2rem;
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-process-grid p {
+  margin: 0;
+
+  font-size: 0.9rem;
+
+  line-height: 1.7;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   IMPORTANT NOTE
+========================================= */
+
+.solar-savings-note {
+  padding: 80px 0;
+
+  background: var(--color-light-green);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.solar-savings-note-content {
+  max-width: 800px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.solar-savings-note-content h2 {
+  margin: 0 0 16px;
+
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-note-content p {
+  margin: 0;
+
+  font-size: 0.95rem;
+
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.solar-savings-cta {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 100px 0;
+
+  background: var(--color-navy);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.solar-savings-cta::before {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  top: -150px;
+  right: -100px;
+
+  border-radius: 50%;
+
+  background: rgba(245, 183, 0, 0.08);
+}
+
+.solar-savings-cta::after {
+  content: "";
+
+  position: absolute;
+
+  width: 250px;
+  height: 250px;
+
+  bottom: -150px;
+  left: -100px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.solar-savings-cta-content {
+  position: relative;
+
+  z-index: 2;
+
+  max-width: 760px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.solar-savings-cta .solar-savings-section-tag {
+  color: var(--color-solar-yellow);
+}
+
+.solar-savings-cta h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+
+  line-height: 1.2;
+
+  color: var(--color-white);
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-cta p {
+  max-width: 650px;
+
+  margin: 0 auto 30px;
+
+  font-size: 1rem;
+
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  transition: color 0.35s ease;
+}
+
+.solar-savings-cta-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 14px 26px;
+
+  border-radius: 8px;
+
+  background: var(--color-solar-yellow);
+
+  color: var(--color-navy);
+
+  font-size: 0.9rem;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.solar-savings-cta-button:hover {
+  transform: translateY(-3px);
+
+  box-shadow: var(--shadow-md);
+}
+
+
+/* =========================================
+   DARK MODE — SOLAR SAVINGS
+========================================= */
+
+[data-theme="dark"] .solar-savings-page {
+  background: #07130e;
+
+  color: #edf5f0;
+}
+
+
+/* =========================================
+   DARK HERO
+========================================= */
+
+[data-theme="dark"] .solar-savings-hero {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(245, 183, 0, 0.11),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #07130e,
+      #0b2419
+    );
+}
+
+[data-theme="dark"] .solar-savings-eyebrow {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .solar-savings-hero h1 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .solar-savings-hero h1 span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .solar-savings-hero p {
+  color: #a5b5ac;
+}
+
+
+/* =========================================
+   DARK INTRO
+========================================= */
+
+[data-theme="dark"] .solar-savings-intro {
+  background: #0b1d15;
+}
+
+[data-theme="dark"] .solar-savings-section-tag {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .solar-savings-section-heading h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .solar-savings-section-heading p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   DARK BENEFITS
+========================================= */
+
+[data-theme="dark"] .solar-savings-benefit {
+  background: #10251c;
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.16);
+}
+
+[data-theme="dark"] .solar-savings-benefit:hover {
+  background: #142c21;
+
+  border-color: rgba(245, 183, 0, 0.22);
+
+  box-shadow:
+    0 22px 50px rgba(0, 0, 0, 0.23);
+}
+
+[data-theme="dark"] .solar-savings-benefit > span {
+  background: #183126;
+
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .solar-savings-benefit h3 {
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .solar-savings-benefit p {
+  color: #91a39a;
+}
+
+
+/* =========================================
+   DARK CALCULATOR
+========================================= */
+
+[data-theme="dark"] .solar-savings-calculator {
+  background: #07130e;
+}
+
+[data-theme="dark"] .solar-savings-calculator-content h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .solar-savings-calculator-content > p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   DARK CALCULATOR BOX
+========================================= */
+
+[data-theme="dark"] .solar-savings-calculator-box {
+  background: #10251c;
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.22);
+}
+
+[data-theme="dark"] .calculator-field label {
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .calculator-field input {
+  background: #0b1d15;
+
+  border-color: rgba(255, 255, 255, 0.12);
+
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .calculator-field input:focus {
+  border-color: #f5c84c;
+
+  box-shadow:
+    0 0 0 3px rgba(245, 183, 0, 0.10);
+}
+
+[data-theme="dark"] .calculator-field input::placeholder {
+  color: #718178;
+}
+
+
+/* =========================================
+   DARK CALCULATOR RESULTS
+========================================= */
+
+[data-theme="dark"] .calculator-result {
+  background: #183126;
+
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+[data-theme="dark"] .calculator-result span {
+  color: #91a39a;
+}
+
+[data-theme="dark"] .calculator-result strong {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .calculator-disclaimer {
+  color: #819188;
+}
+
+
+/* =========================================
+   DARK PROCESS
+========================================= */
+
+[data-theme="dark"] .solar-savings-process {
+  background: #0b1d15;
+}
+
+[data-theme="dark"] .solar-savings-process-grid article {
+  background: #10251c;
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.14);
+}
+
+[data-theme="dark"] .solar-savings-process-grid article:hover {
+  background: #142c21;
+
+  border-color: rgba(245, 183, 0, 0.22);
+
+  box-shadow:
+    0 22px 50px rgba(0, 0, 0, 0.22);
+}
+
+[data-theme="dark"] .solar-savings-process-grid article > span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .solar-savings-process-grid h3 {
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .solar-savings-process-grid p {
+  color: #91a39a;
+}
+
+
+/* =========================================
+   DARK IMPORTANT NOTE
+========================================= */
+
+[data-theme="dark"] .solar-savings-note {
+  background:
+    linear-gradient(
+      135deg,
+      #102c20,
+      #0d2419
+    );
+}
+
+[data-theme="dark"] .solar-savings-note-content h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .solar-savings-note-content p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   DARK CTA
+========================================= */
+
+[data-theme="dark"] .solar-savings-cta {
+  background:
+    linear-gradient(
+      135deg,
+      #091b13,
+      #0b2b1e
+    );
+}
+
+[data-theme="dark"] .solar-savings-cta::before {
+  background: rgba(245, 183, 0, 0.10);
+}
+
+[data-theme="dark"] .solar-savings-cta::after {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+[data-theme="dark"] .solar-savings-cta .solar-savings-section-tag {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .solar-savings-cta h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .solar-savings-cta p {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+[data-theme="dark"] .solar-savings-cta-button {
+  background: #f5c84c;
+
+  color: #10261b;
+}
+
+[data-theme="dark"] .solar-savings-cta-button:hover {
+  background: #ffd967;
+
+  box-shadow:
+    0 12px 30px rgba(245, 183, 0, 0.18);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .solar-savings-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  .solar-savings-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .calculator-results {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .solar-savings-container {
+    width: min(92%, 1200px);
+  }
+
+  .solar-savings-hero {
+    padding: 75px 0;
+  }
+
+  .solar-savings-hero p {
+    font-size: 0.95rem;
+  }
+
+  .solar-savings-intro,
+  .solar-savings-calculator,
+  .solar-savings-process,
+  .solar-savings-cta {
+    padding: 70px 0;
+  }
+
+  .solar-savings-note {
+    padding: 65px 0;
+  }
+
+  .solar-savings-benefits,
+  .solar-savings-process-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .solar-savings-benefit,
+  .solar-savings-process-grid article {
+    padding: 27px;
+  }
+
+  .solar-savings-calculator-box {
+    padding: 25px 20px;
+  }
+
+  .calculator-results {
+    grid-template-columns: 1fr;
+
+    gap: 12px;
+  }
+
+  .calculator-result {
+    padding: 18px;
+  }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .solar-savings-page *,
+  .solar-savings-page *::before,
+  .solar-savings-page *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}

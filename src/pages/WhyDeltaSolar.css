@@ -1,0 +1,888 @@
+/* =========================================
+   WHY DELTA SOLAR PAGE
+========================================= */
+
+.why-delta-page {
+  color: var(--color-navy);
+
+  background: var(--color-white);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.why-delta-container {
+  width: min(1200px, 90%);
+
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.why-delta-hero {
+  padding: 110px 0;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(236, 253, 245, 0.95),
+      rgba(240, 253, 250, 0.75)
+    );
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.why-delta-hero .why-delta-container {
+  max-width: 850px;
+}
+
+.why-delta-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 18px;
+
+  font-size: 0.82rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1.6px;
+
+  color: var(--color-primary);
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-hero h1 {
+  margin: 0 0 22px;
+
+  font-size: clamp(2.3rem, 5vw, 4rem);
+
+  line-height: 1.1;
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-hero h1 span {
+  display: block;
+
+  color: var(--color-primary);
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-hero p {
+  max-width: 720px;
+
+  margin: 0 auto;
+
+  font-size: 1.05rem;
+
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.why-delta-benefits {
+  padding: 100px 0;
+
+  background: var(--color-white);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.why-delta-section-heading {
+  max-width: 720px;
+
+  margin-bottom: 50px;
+}
+
+.why-delta-section-tag {
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1.4px;
+
+  color: var(--color-primary);
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-section-heading h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+
+  line-height: 1.2;
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-section-heading p {
+  margin: 0;
+
+  font-size: 0.98rem;
+
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   BENEFIT GRID
+========================================= */
+
+.why-delta-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+}
+
+
+/* =========================================
+   BENEFIT CARD
+========================================= */
+
+.why-delta-card {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 32px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease;
+}
+
+
+/* Top accent */
+
+.why-delta-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 0;
+
+  height: 3px;
+
+  background: var(--color-secondary);
+
+  transition: width 0.4s ease;
+}
+
+.why-delta-card:hover {
+  transform: translateY(-7px);
+
+  border-color: var(--color-primary);
+
+  box-shadow: var(--shadow-md);
+}
+
+.why-delta-card:hover::before {
+  width: 100%;
+}
+
+
+/* =========================================
+   CARD NUMBER
+========================================= */
+
+.why-delta-card > span {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  margin-bottom: 22px;
+
+  border-radius: 50%;
+
+  background: var(--color-light-bg);
+
+  color: var(--color-primary);
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.why-delta-card:hover > span {
+  transform: scale(1.1) rotate(6deg);
+
+  background: var(--color-primary);
+
+  color: var(--color-white);
+}
+
+
+/* =========================================
+   CARD TITLE
+========================================= */
+
+.why-delta-card h3 {
+  margin: 0 0 12px;
+
+  font-size: 1.25rem;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.why-delta-card:hover h3 {
+  transform: translateX(4px);
+
+  color: var(--color-primary);
+}
+
+
+/* =========================================
+   CARD DESCRIPTION
+========================================= */
+
+.why-delta-card p {
+  margin: 0;
+
+  font-size: 0.92rem;
+
+  line-height: 1.7;
+
+  color: var(--color-text-secondary);
+
+  transition:
+    transform 0.3s ease,
+    color 0.35s ease;
+}
+
+.why-delta-card:hover p {
+  transform: translateX(3px);
+}
+
+
+/* =========================================
+   COMMITMENT
+========================================= */
+
+.why-delta-commitment {
+  padding: 100px 0;
+
+  background: var(--color-light-bg);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.why-delta-commitment-grid {
+  display: grid;
+
+  grid-template-columns: 1.4fr 0.8fr;
+
+  gap: 70px;
+
+  align-items: center;
+}
+
+.why-delta-commitment-content {
+  max-width: 700px;
+}
+
+.why-delta-commitment-content h2 {
+  margin: 0 0 22px;
+
+  font-size: clamp(2rem, 4vw, 2.8rem);
+
+  line-height: 1.2;
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-commitment-content p {
+  margin: 0 0 18px;
+
+  font-size: 0.98rem;
+
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-commitment-content p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================
+   COMMITMENT HIGHLIGHT
+========================================= */
+
+.why-delta-commitment-highlight {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 45px;
+
+  background: var(--color-primary);
+
+  color: var(--color-white);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-md);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    background 0.35s ease;
+}
+
+.why-delta-commitment-highlight::before {
+  content: "";
+
+  position: absolute;
+
+  width: 180px;
+  height: 180px;
+
+  top: -90px;
+  right: -60px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.07);
+}
+
+.why-delta-commitment-highlight:hover {
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.why-delta-highlight-number {
+  position: relative;
+
+  z-index: 2;
+
+  display: block;
+
+  margin-bottom: 30px;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  letter-spacing: 1.2px;
+
+  color: var(--color-solar-yellow);
+}
+
+.why-delta-commitment-highlight h3 {
+  position: relative;
+
+  z-index: 2;
+
+  margin: 0 0 10px;
+
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+
+  line-height: 1.1;
+
+  color: var(--color-white);
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.why-delta-commitment-highlight h3:hover {
+  transform: translateX(5px);
+
+  color: var(--color-solar-yellow);
+}
+
+.why-delta-commitment-highlight h3:last-child {
+  margin-bottom: 0;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.why-delta-cta {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 100px 0;
+
+  background: var(--color-navy);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.why-delta-cta::before {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  top: -150px;
+  right: -100px;
+
+  border-radius: 50%;
+
+  background: rgba(245, 183, 0, 0.08);
+}
+
+.why-delta-cta::after {
+  content: "";
+
+  position: absolute;
+
+  width: 250px;
+  height: 250px;
+
+  bottom: -150px;
+  left: -100px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.why-delta-cta-content {
+  position: relative;
+
+  z-index: 2;
+
+  max-width: 760px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.why-delta-cta .why-delta-section-tag {
+  color: var(--color-solar-yellow);
+}
+
+.why-delta-cta h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+
+  line-height: 1.2;
+
+  color: var(--color-white);
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-cta p {
+  max-width: 650px;
+
+  margin: 0 auto 30px;
+
+  font-size: 1rem;
+
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  transition: color 0.35s ease;
+}
+
+.why-delta-cta-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 14px 26px;
+
+  border-radius: 8px;
+
+  background: var(--color-solar-yellow);
+
+  color: var(--color-navy);
+
+  font-size: 0.9rem;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.why-delta-cta-button:hover {
+  transform: translateY(-3px);
+
+  box-shadow: var(--shadow-md);
+}
+
+
+/* =========================================
+   DARK MODE — WHY DELTA SOLAR
+========================================= */
+
+[data-theme="dark"] .why-delta-page {
+  background: #07130e;
+
+  color: #edf5f0;
+}
+
+
+/* =========================================
+   DARK HERO
+========================================= */
+
+[data-theme="dark"] .why-delta-hero {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(245, 183, 0, 0.10),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #07130e,
+      #0b2419
+    );
+}
+
+[data-theme="dark"] .why-delta-eyebrow {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-hero h1 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .why-delta-hero h1 span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-hero p {
+  color: #a5b5ac;
+}
+
+
+/* =========================================
+   DARK BENEFITS
+========================================= */
+
+[data-theme="dark"] .why-delta-benefits {
+  background: #0b1d15;
+}
+
+[data-theme="dark"] .why-delta-section-tag {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-section-heading h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .why-delta-section-heading p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   DARK BENEFIT CARDS
+========================================= */
+
+[data-theme="dark"] .why-delta-card {
+  background: #10251c;
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.16);
+}
+
+[data-theme="dark"] .why-delta-card:hover {
+  background: #142c21;
+
+  border-color: rgba(245, 183, 0, 0.25);
+
+  box-shadow:
+    0 22px 50px rgba(0, 0, 0, 0.23);
+}
+
+[data-theme="dark"] .why-delta-card::before {
+  background: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-card > span {
+  background: #183126;
+
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-card:hover > span {
+  background: #f5c84c;
+
+  color: #10261b;
+}
+
+[data-theme="dark"] .why-delta-card h3 {
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .why-delta-card:hover h3 {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-card p {
+  color: #91a39a;
+}
+
+
+/* =========================================
+   DARK COMMITMENT
+========================================= */
+
+[data-theme="dark"] .why-delta-commitment {
+  background: #07130e;
+}
+
+[data-theme="dark"] .why-delta-commitment-content h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .why-delta-commitment-content p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   DARK COMMITMENT HIGHLIGHT
+========================================= */
+
+[data-theme="dark"] .why-delta-commitment-highlight {
+  background:
+    linear-gradient(
+      135deg,
+      #0f3a27,
+      #0b2b1e
+    );
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.22);
+}
+
+[data-theme="dark"] .why-delta-commitment-highlight::before {
+  background: rgba(245, 183, 0, 0.08);
+}
+
+[data-theme="dark"] .why-delta-highlight-number {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-commitment-highlight h3 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .why-delta-commitment-highlight h3:hover {
+  color: #f5c84c;
+}
+
+
+/* =========================================
+   DARK CTA
+========================================= */
+
+[data-theme="dark"] .why-delta-cta {
+  background:
+    linear-gradient(
+      135deg,
+      #091b13,
+      #0b2b1e
+    );
+}
+
+[data-theme="dark"] .why-delta-cta::before {
+  background: rgba(245, 183, 0, 0.10);
+}
+
+[data-theme="dark"] .why-delta-cta::after {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+[data-theme="dark"] .why-delta-cta .why-delta-section-tag {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .why-delta-cta h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .why-delta-cta p {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+[data-theme="dark"] .why-delta-cta-button {
+  background: #f5c84c;
+
+  color: #10261b;
+}
+
+[data-theme="dark"] .why-delta-cta-button:hover {
+  background: #ffd967;
+
+  box-shadow:
+    0 12px 30px rgba(245, 183, 0, 0.18);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .why-delta-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-delta-commitment-grid {
+    grid-template-columns: 1fr;
+
+    gap: 40px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .why-delta-container {
+    width: min(92%, 1200px);
+  }
+
+  .why-delta-hero {
+    padding: 75px 0;
+  }
+
+  .why-delta-hero p {
+    font-size: 0.95rem;
+  }
+
+  .why-delta-benefits,
+  .why-delta-commitment,
+  .why-delta-cta {
+    padding: 70px 0;
+  }
+
+  .why-delta-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .why-delta-card {
+    padding: 27px;
+  }
+
+  .why-delta-commitment-grid {
+    gap: 30px;
+  }
+
+  .why-delta-commitment-highlight {
+    padding: 35px;
+  }
+
+  .why-delta-commitment-highlight h3 {
+    font-size: 2rem;
+  }
+
+  .why-delta-cta-button {
+    width: 100%;
+  }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .why-delta-page *,
+  .why-delta-page *::before,
+  .why-delta-page *::after {
+    transition: none !important;
+
+    animation: none !important;
+  }
+
+}

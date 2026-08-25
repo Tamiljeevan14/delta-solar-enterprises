@@ -1,0 +1,160 @@
+/* =========================================
+   FINAL CTA SECTION
+========================================= */
+
+.final-cta {
+  padding: 100px 0;
+  background: var(--color-navy);
+}
+
+.final-cta-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+.final-cta-content {
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* =========================================
+   TAG
+========================================= */
+
+.final-cta-tag {
+  display: inline-block;
+  margin-bottom: 16px;
+
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+
+  color: var(--color-solar-yellow);
+}
+
+/* =========================================
+   TITLE
+========================================= */
+
+.final-cta-title {
+  margin: 0 0 20px;
+
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  line-height: 1.12;
+  font-weight: 700;
+
+  color: var(--color-white);
+}
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+.final-cta-description {
+  max-width: 680px;
+  margin: 0 auto;
+
+  font-size: 1.05rem;
+  line-height: 1.75;
+
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.final-cta-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  margin-top: 36px;
+}
+
+/* =========================================
+   PRIMARY BUTTON
+========================================= */
+
+.final-cta-primary,
+.final-cta-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 50px;
+  padding: 0 26px;
+
+  border-radius: 8px;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease;
+}
+
+.final-cta-primary {
+  background: var(--color-solar-yellow);
+  color: var(--color-navy);
+}
+
+.final-cta-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+/* =========================================
+   SECONDARY BUTTON
+========================================= */
+
+.final-cta-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+
+  background: transparent;
+  color: var(--color-white);
+}
+
+.final-cta-secondary:hover {
+  transform: translateY(-3px);
+
+  background: rgba(255, 255, 255, 0.08);
+
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .final-cta {
+    padding: 75px 0;
+  }
+
+  .final-cta-container {
+    width: min(92%, 1100px);
+  }
+
+  .final-cta-description {
+    font-size: 0.95rem;
+  }
+
+  .final-cta-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .final-cta-primary,
+  .final-cta-secondary {
+    width: 100%;
+    max-width: 320px;
+  }
+}

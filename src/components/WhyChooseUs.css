@@ -1,0 +1,253 @@
+/* ========================================
+   Why Choose Delta Solar
+======================================== */
+
+.why-section {
+  padding: 110px 0;
+
+  background: var(--color-background-soft);
+}
+
+.why-container {
+  width: min(100% - 40px, var(--container-width));
+
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   Heading
+======================================== */
+
+.why-heading {
+  max-width: 700px;
+
+  margin-bottom: 55px;
+}
+
+.why-heading h2 {
+  margin: 0;
+
+  color: var(--color-navy);
+
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+
+  line-height: 1.08;
+
+  letter-spacing: -0.035em;
+}
+
+.why-heading h2 span {
+  display: block;
+
+  color: var(--color-primary);
+}
+
+.why-heading p {
+  max-width: 620px;
+
+  margin-top: 20px;
+
+  color: var(--color-text-light);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Cards Grid
+======================================== */
+
+.why-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+
+/* ========================================
+   Card
+======================================== */
+
+.why-card {
+  position: relative;
+
+  min-height: 270px;
+
+  padding: 28px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-md);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+
+  border-color: rgba(11, 61, 46, 0.18);
+
+  box-shadow: var(--shadow-md);
+}
+
+
+/* ========================================
+   Card Top
+======================================== */
+
+.why-card-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.why-number {
+  color: var(--color-text-light);
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.1em;
+}
+
+.why-icon {
+  width: 44px;
+  height: 44px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 11px;
+
+  background: rgba(245, 183, 0, 0.12);
+
+  color: var(--color-primary);
+
+  font-size: 19px;
+  font-weight: 700;
+}
+
+
+/* ========================================
+   Card Content
+======================================== */
+
+.why-card h3 {
+  margin-top: 30px;
+
+  color: var(--color-navy);
+
+  font-size: 18px;
+
+  line-height: 1.25;
+}
+
+.why-card p {
+  margin-top: 12px;
+
+  color: var(--color-text-light);
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Accent Line
+======================================== */
+
+.why-card::after {
+  content: "";
+
+  position: absolute;
+
+  left: 28px;
+  bottom: 0;
+
+  width: 35px;
+  height: 3px;
+
+  border-radius: 10px 10px 0 0;
+
+  background: var(--color-secondary);
+
+  transition: width 0.25s ease;
+}
+
+.why-card:hover::after {
+  width: 65px;
+}
+
+
+/* ========================================
+   Tablet
+======================================== */
+
+@media (max-width: 950px) {
+
+  .why-section {
+    padding: 85px 0;
+  }
+
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+/* ========================================
+   Mobile
+======================================== */
+
+@media (max-width: 600px) {
+
+  .why-section {
+    padding: 70px 0;
+  }
+
+  .why-container {
+    width: min(100% - 30px, var(--container-width));
+  }
+
+  .why-heading {
+    margin-bottom: 40px;
+  }
+
+  .why-heading h2 {
+    font-size: 2.25rem;
+  }
+
+  .why-heading p {
+    font-size: 14px;
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr;
+
+    gap: 14px;
+  }
+
+  .why-card {
+    min-height: 250px;
+
+    padding: 24px;
+  }
+
+  .why-card h3 {
+    margin-top: 25px;
+  }
+}

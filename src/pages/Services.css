@@ -1,0 +1,952 @@
+/* =========================================
+   SERVICES PAGE
+========================================= */
+
+.services-page {
+  color: var(--color-navy);
+
+  background: var(--color-white);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.services-container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.services-hero {
+  padding: 110px 0;
+
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(236, 253, 245, 0.95),
+      rgba(240, 253, 250, 0.75)
+    );
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.services-hero .services-container {
+  max-width: 850px;
+}
+
+.services-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 18px;
+
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+
+  color: var(--color-primary);
+
+  transition: color 0.35s ease;
+}
+
+.services-hero h1 {
+  margin: 0 0 22px;
+
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.1;
+
+  transition: color 0.35s ease;
+}
+
+.services-hero h1 span {
+  display: block;
+
+  color: var(--color-primary);
+
+  transition: color 0.35s ease;
+}
+
+.services-hero p {
+  max-width: 720px;
+
+  margin: 0 auto;
+
+  font-size: 1.05rem;
+  line-height: 1.8;
+
+  color: var(--color-text-light);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   SERVICES OVERVIEW
+========================================= */
+
+.services-overview {
+  padding: 100px 0;
+
+  background: var(--color-white);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.services-section-heading {
+  max-width: 720px;
+
+  margin-bottom: 55px;
+}
+
+.services-section-tag {
+  display: inline-block;
+
+  margin-bottom: 14px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+
+  color: var(--color-primary);
+
+  transition: color 0.35s ease;
+}
+
+.services-section-heading h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  line-height: 1.2;
+
+  transition: color 0.35s ease;
+}
+
+.services-section-heading p {
+  margin: 0;
+
+  font-size: 0.98rem;
+  line-height: 1.8;
+
+  color: var(--color-text-light);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   SERVICE GRID
+========================================= */
+
+.services-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+}
+
+
+/* =========================================
+   SERVICE CARD
+========================================= */
+
+.service-card {
+  position: relative;
+
+  overflow: hidden;
+
+  display: flex;
+
+  flex-direction: column;
+
+  min-height: 280px;
+
+  padding: 32px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease,
+    background 0.35s ease;
+}
+
+
+/* Animated top line */
+
+.service-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 0;
+  height: 3px;
+
+  background: var(--color-secondary);
+
+  transition: width 0.4s ease;
+}
+
+
+/* Soft background glow */
+
+.service-card::after {
+  content: "";
+
+  position: absolute;
+
+  width: 120px;
+  height: 120px;
+
+  right: -60px;
+  bottom: -60px;
+
+  border-radius: 50%;
+
+  background: rgba(11, 61, 46, 0.05);
+
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease,
+    background 0.35s ease;
+}
+
+
+/* Card hover */
+
+.service-card:hover {
+  transform: translateY(-8px);
+
+  border-color: var(--color-primary);
+
+  box-shadow: var(--shadow-lg);
+}
+
+.service-card:hover::before {
+  width: 100%;
+}
+
+.service-card:hover::after {
+  transform: scale(2.2);
+
+  opacity: 0.7;
+}
+
+
+/* =========================================
+   SERVICE NUMBER
+========================================= */
+
+.service-number {
+  position: relative;
+
+  z-index: 2;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  margin-bottom: 24px;
+
+  border-radius: 50%;
+
+  background: var(--color-background-soft);
+
+  color: var(--color-primary);
+
+  font-size: 0.8rem;
+  font-weight: 700;
+
+  transition:
+    transform 0.35s ease,
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.service-card:hover .service-number {
+  transform: scale(1.12) rotate(8deg);
+
+  background: var(--color-primary);
+
+  color: var(--color-white);
+}
+
+
+/* =========================================
+   SERVICE TITLE
+========================================= */
+
+.service-card h3 {
+  position: relative;
+
+  z-index: 2;
+
+  margin: 0 0 12px;
+
+  font-size: 1.3rem;
+
+  line-height: 1.3;
+
+  transition:
+    transform 0.35s ease,
+    color 0.35s ease;
+}
+
+.service-card:hover h3 {
+  transform: translateX(4px);
+
+  color: var(--color-primary);
+}
+
+
+/* =========================================
+   SERVICE DESCRIPTION
+========================================= */
+
+.service-card p {
+  position: relative;
+
+  z-index: 2;
+
+  margin: 0;
+
+  font-size: 0.92rem;
+
+  line-height: 1.7;
+
+  color: var(--color-text-light);
+
+  transition:
+    transform 0.35s ease,
+    color 0.35s ease;
+}
+
+.service-card:hover p {
+  transform: translateX(4px);
+}
+
+
+/* =========================================
+   PROCESS SECTION
+========================================= */
+
+.services-process {
+  padding: 100px 0;
+
+  background: var(--color-background-soft);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+.services-process-grid {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 22px;
+}
+
+
+/* =========================================
+   PROCESS CARD
+========================================= */
+
+.services-process-step {
+  position: relative;
+
+  overflow: hidden;
+
+  min-height: 220px;
+
+  padding: 30px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease,
+    background 0.35s ease;
+}
+
+.services-process-step::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 0;
+  height: 3px;
+
+  background: var(--color-primary);
+
+  transition: width 0.35s ease;
+}
+
+.services-process-step:hover {
+  transform: translateY(-6px);
+
+  border-color: var(--color-primary);
+
+  box-shadow: var(--shadow-md);
+}
+
+.services-process-step:hover::before {
+  width: 100%;
+}
+
+
+/* =========================================
+   PROCESS NUMBER
+========================================= */
+
+.services-process-step > span {
+  display: block;
+
+  margin-bottom: 20px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+
+  color: var(--color-primary);
+
+  transition:
+    transform 0.3s ease,
+    color 0.35s ease;
+}
+
+.services-process-step:hover > span {
+  transform: translateX(5px);
+}
+
+
+/* =========================================
+   PROCESS TITLE
+========================================= */
+
+.services-process-step h3 {
+  margin: 0 0 10px;
+
+  font-size: 1.2rem;
+
+  transition:
+    transform 0.3s ease,
+    color 0.3s ease;
+}
+
+.services-process-step:hover h3 {
+  transform: translateX(4px);
+
+  color: var(--color-primary);
+}
+
+
+/* =========================================
+   PROCESS DESCRIPTION
+========================================= */
+
+.services-process-step p {
+  margin: 0;
+
+  font-size: 0.9rem;
+
+  line-height: 1.7;
+
+  color: var(--color-text-light);
+
+  transition: color 0.35s ease;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.services-cta {
+  position: relative;
+
+  overflow: hidden;
+
+  padding: 100px 0;
+
+  background: var(--color-navy);
+
+  transition:
+    background 0.35s ease,
+    color 0.35s ease;
+}
+
+
+/* CTA decorative glow */
+
+.services-cta::before {
+  content: "";
+
+  position: absolute;
+
+  width: 300px;
+  height: 300px;
+
+  top: -150px;
+  right: -100px;
+
+  border-radius: 50%;
+
+  background: rgba(245, 183, 0, 0.08);
+}
+
+.services-cta::after {
+  content: "";
+
+  position: absolute;
+
+  width: 250px;
+  height: 250px;
+
+  bottom: -150px;
+  left: -100px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.services-cta-content {
+  position: relative;
+
+  z-index: 2;
+
+  max-width: 760px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.services-cta .services-section-tag {
+  color: var(--color-secondary);
+}
+
+.services-cta h2 {
+  margin: 0 0 18px;
+
+  font-size: clamp(2rem, 4vw, 3rem);
+
+  line-height: 1.2;
+
+  color: var(--color-white);
+
+  transition: color 0.35s ease;
+}
+
+.services-cta p {
+  max-width: 650px;
+
+  margin: 0 auto 30px;
+
+  font-size: 1rem;
+
+  line-height: 1.7;
+
+  color: rgba(255, 255, 255, 0.75);
+
+  transition: color 0.35s ease;
+}
+
+.services-cta-button {
+  display: inline-flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  padding: 14px 26px;
+
+  border-radius: 8px;
+
+  background: var(--color-secondary);
+
+  color: var(--color-navy);
+
+  font-size: 0.9rem;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    background 0.3s ease,
+    color 0.3s ease;
+}
+
+.services-cta-button:hover {
+  transform: translateY(-3px);
+
+  background: var(--color-secondary-dark);
+
+  box-shadow: var(--shadow-lg);
+}
+
+
+/* =========================================
+   DARK MODE — SERVICES PAGE
+========================================= */
+
+[data-theme="dark"] .services-page {
+  background: #07130e;
+
+  color: #edf5f0;
+}
+
+
+/* =========================================
+   DARK HERO
+========================================= */
+
+[data-theme="dark"] .services-hero {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(245, 183, 0, 0.10),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #07130e,
+      #0b2419
+    );
+}
+
+[data-theme="dark"] .services-eyebrow {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .services-hero h1 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .services-hero h1 span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .services-hero p {
+  color: #a5b5ac;
+}
+
+
+/* =========================================
+   DARK OVERVIEW
+========================================= */
+
+[data-theme="dark"] .services-overview {
+  background: #0b1d15;
+}
+
+[data-theme="dark"] .services-section-tag {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .services-section-heading h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .services-section-heading p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   DARK SERVICE CARDS
+========================================= */
+
+[data-theme="dark"] .service-card {
+  background: #10251c;
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.16);
+}
+
+[data-theme="dark"] .service-card:hover {
+  background: #142c21;
+
+  border-color: rgba(245, 183, 0, 0.25);
+
+  box-shadow:
+    0 22px 50px rgba(0, 0, 0, 0.23);
+}
+
+[data-theme="dark"] .service-card::before {
+  background: #f5c84c;
+}
+
+[data-theme="dark"] .service-card::after {
+  background: rgba(245, 183, 0, 0.06);
+}
+
+[data-theme="dark"] .service-number {
+  background: #183126;
+
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .service-card:hover .service-number {
+  background: #f5c84c;
+
+  color: #10261b;
+}
+
+[data-theme="dark"] .service-card h3 {
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .service-card:hover h3 {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .service-card p {
+  color: #91a39a;
+}
+
+
+/* =========================================
+   DARK PROCESS
+========================================= */
+
+[data-theme="dark"] .services-process {
+  background: #07130e;
+}
+
+[data-theme="dark"] .services-process-step {
+  background: #10251c;
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.16);
+}
+
+[data-theme="dark"] .services-process-step:hover {
+  background: #142c21;
+
+  border-color: rgba(245, 183, 0, 0.25);
+
+  box-shadow:
+    0 22px 50px rgba(0, 0, 0, 0.23);
+}
+
+[data-theme="dark"] .services-process-step::before {
+  background: #f5c84c;
+}
+
+[data-theme="dark"] .services-process-step > span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .services-process-step h3 {
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .services-process-step:hover h3 {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .services-process-step p {
+  color: #91a39a;
+}
+
+
+/* =========================================
+   DARK CTA
+========================================= */
+
+[data-theme="dark"] .services-cta {
+  background:
+    linear-gradient(
+      135deg,
+      #091b13,
+      #0b2b1e
+    );
+}
+
+[data-theme="dark"] .services-cta::before {
+  background: rgba(245, 183, 0, 0.10);
+}
+
+[data-theme="dark"] .services-cta::after {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+[data-theme="dark"] .services-cta .services-section-tag {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .services-cta h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .services-cta p {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+[data-theme="dark"] .services-cta-button {
+  background: #f5c84c;
+
+  color: #10261b;
+}
+
+[data-theme="dark"] .services-cta-button:hover {
+  background: #ffd967;
+
+  box-shadow:
+    0 12px 30px rgba(245, 183, 0, 0.18);
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .services-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .service-card {
+    min-height: 270px;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .services-container {
+    width: min(92%, 1200px);
+  }
+
+  .services-hero {
+    padding: 75px 0;
+  }
+
+  .services-hero p {
+    font-size: 0.95rem;
+  }
+
+  .services-overview,
+  .services-process,
+  .services-cta {
+    padding: 70px 0;
+  }
+
+  .services-section-heading {
+    margin-bottom: 35px;
+  }
+
+  .services-grid,
+  .services-process-grid {
+    grid-template-columns: 1fr;
+
+    gap: 18px;
+  }
+
+  .service-card,
+  .services-process-step {
+    min-height: auto;
+
+    padding: 27px;
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .service-card,
+  .services-process-step {
+    padding: 24px;
+  }
+
+  .service-card h3 {
+    font-size: 1.2rem;
+  }
+
+  .service-card p,
+  .services-process-step p {
+    font-size: 0.88rem;
+  }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .service-card,
+  .service-card::before,
+  .service-card::after,
+  .service-number,
+  .service-card h3,
+  .service-card p,
+  .services-process-step,
+  .services-process-step::before,
+  .services-process-step > span,
+  .services-process-step h3,
+  .services-cta-button {
+    transition: none;
+  }
+
+}

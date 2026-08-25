@@ -1,0 +1,617 @@
+/* =========================================
+   ABOUT PAGE
+========================================= */
+
+.about-page {
+  color: var(--color-navy);
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.about-container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+}
+
+/* =========================================
+   ABOUT HERO
+========================================= */
+
+.about-hero {
+  padding: 110px 0;
+  text-align: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      rgba(236, 253, 245, 0.95),
+      rgba(240, 253, 250, 0.75)
+    );
+}
+
+.about-hero .about-container {
+  max-width: 850px;
+}
+
+.about-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+
+  color: var(--color-primary-green);
+}
+
+.about-hero h1 {
+  margin: 0 0 22px;
+
+  font-size: clamp(2.3rem, 5vw, 4rem);
+  line-height: 1.1;
+}
+
+.about-hero h1 span {
+  display: block;
+  color: var(--color-primary-green);
+}
+
+.about-hero p {
+  max-width: 720px;
+  margin: 0 auto;
+
+  font-size: 1.05rem;
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+}
+
+/* =========================================
+   INTRO SECTION
+========================================= */
+
+.about-intro {
+  padding: 100px 0;
+  background: var(--color-white);
+}
+
+.about-grid {
+  display: grid;
+
+  grid-template-columns: 1.4fr 0.8fr;
+
+  gap: 70px;
+
+  align-items: center;
+}
+
+.about-section-tag {
+  display: inline-block;
+  margin-bottom: 14px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+
+  color: var(--color-primary-green);
+}
+
+.about-content h2,
+.about-section-heading h2,
+.about-mission-content h2 {
+  margin: 0 0 20px;
+
+  font-size: clamp(1.9rem, 4vw, 2.8rem);
+  line-height: 1.2;
+}
+
+.about-content p,
+.about-section-heading p,
+.about-mission-content p {
+  margin: 0 0 16px;
+
+  font-size: 0.98rem;
+  line-height: 1.8;
+
+  color: var(--color-text-secondary);
+}
+
+/* =========================================
+   HIGHLIGHT CARD
+========================================= */
+
+.about-highlight {
+  padding: 45px 35px;
+
+  background: var(--color-light-green);
+
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+
+  box-shadow: var(--shadow-sm);
+}
+
+.about-highlight > span {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 48px;
+  height: 48px;
+
+  margin-bottom: 25px;
+
+  border-radius: 50%;
+
+  background: var(--color-primary-green);
+  color: var(--color-white);
+
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.about-highlight h3 {
+  margin: 0 0 12px;
+
+  font-size: 1.5rem;
+}
+
+.about-highlight p {
+  margin: 0;
+
+  font-size: 0.95rem;
+  line-height: 1.7;
+
+  color: var(--color-text-secondary);
+}
+
+/* =========================================
+   APPROACH SECTION
+========================================= */
+
+.about-approach {
+  padding: 100px 0;
+
+  background: var(--color-light-bg);
+}
+
+.about-section-heading {
+  max-width: 720px;
+
+  margin-bottom: 50px;
+}
+
+.about-section-heading p {
+  max-width: 650px;
+}
+
+.about-approach-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 24px;
+}
+
+.about-approach-card {
+  padding: 32px;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-sm);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.about-approach-card:hover {
+  transform: translateY(-5px);
+
+  border-color: var(--color-primary-green);
+
+  box-shadow: var(--shadow-md);
+}
+
+.about-approach-card > span {
+  display: block;
+
+  margin-bottom: 22px;
+
+  font-size: 0.8rem;
+  font-weight: 700;
+
+  color: var(--color-primary-green);
+}
+
+.about-approach-card h3 {
+  margin: 0 0 10px;
+
+  font-size: 1.25rem;
+}
+
+.about-approach-card p {
+  margin: 0;
+
+  font-size: 0.92rem;
+  line-height: 1.7;
+
+  color: var(--color-text-secondary);
+}
+
+/* =========================================
+   MISSION
+========================================= */
+
+.about-mission {
+  padding: 100px 0;
+
+  background: var(--color-navy);
+}
+
+.about-mission-content {
+  max-width: 800px;
+
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.about-mission .about-section-tag {
+  color: var(--color-solar-yellow);
+}
+
+.about-mission h2 {
+  color: var(--color-white);
+}
+
+.about-mission p {
+  max-width: 700px;
+
+  margin: 0 auto;
+
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* =========================================
+   ABOUT CTA
+========================================= */
+
+.about-cta {
+  max-width: 700px;
+
+  margin: 55px auto 0;
+
+  padding-top: 45px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+  text-align: center;
+}
+
+.about-cta h3 {
+  margin: 0 0 10px;
+
+  font-size: clamp(1.5rem, 3vw, 2rem);
+
+  color: var(--color-white);
+}
+
+.about-cta p {
+  margin: 0 0 25px;
+
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.about-cta-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 13px 24px;
+
+  border-radius: 8px;
+
+  background: var(--color-solar-yellow);
+  color: var(--color-navy);
+
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.about-cta-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow: var(--shadow-md);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+  .about-hero {
+    padding: 90px 0;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+
+    gap: 45px;
+  }
+
+  .about-approach-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .about-container {
+    width: min(92%, 1200px);
+  }
+
+  .about-hero {
+    padding: 75px 0;
+  }
+
+  .about-hero p {
+    font-size: 0.95rem;
+  }
+
+  .about-intro,
+  .about-approach,
+  .about-mission {
+    padding: 70px 0;
+  }
+
+  .about-highlight {
+    padding: 32px 25px;
+  }
+
+  .about-approach-card {
+    padding: 27px;
+  }
+
+  .about-cta {
+    margin-top: 40px;
+
+    padding-top: 35px;
+  }
+
+  .about-cta-button {
+    width: 100%;
+  }
+}
+
+/* =========================================
+   DARK MODE — ABOUT PAGE
+========================================= */
+
+[data-theme="dark"] .about-page {
+  background: #07130e;
+  color: #edf5f0;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+[data-theme="dark"] .about-hero {
+  background:
+    radial-gradient(
+      circle at 80% 20%,
+      rgba(245, 183, 0, 0.10),
+      transparent 30%
+    ),
+    linear-gradient(
+      135deg,
+      #07130e,
+      #0b2419
+    );
+}
+
+[data-theme="dark"] .about-eyebrow {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .about-hero h1 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .about-hero h1 span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .about-hero p {
+  color: #a5b5ac;
+}
+
+
+/* =========================================
+   INTRO
+========================================= */
+
+[data-theme="dark"] .about-intro {
+  background: #0b1d15;
+}
+
+[data-theme="dark"] .about-content h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .about-content p {
+  color: #9eafa5;
+}
+
+[data-theme="dark"] .about-section-tag {
+  color: #f5c84c;
+}
+
+
+/* =========================================
+   HIGHLIGHT
+========================================= */
+
+[data-theme="dark"] .about-highlight {
+  background:
+    radial-gradient(
+      circle at 80% 15%,
+      rgba(245, 183, 0, 0.14),
+      transparent 28%
+    ),
+    linear-gradient(
+      145deg,
+      #0d3c2c,
+      #10281e
+    );
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.2);
+}
+
+[data-theme="dark"] .about-highlight > span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .about-highlight h3 {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .about-highlight p {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+
+/* =========================================
+   APPROACH
+========================================= */
+
+[data-theme="dark"] .about-approach {
+  background: #07130e;
+}
+
+[data-theme="dark"] .about-section-heading h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .about-section-heading p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   APPROACH CARDS
+========================================= */
+
+[data-theme="dark"] .about-approach-card {
+  background: #10251c;
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 15px 40px rgba(0, 0, 0, 0.16);
+}
+
+[data-theme="dark"] .about-approach-card:hover {
+  background: #142c21;
+
+  border-color: rgba(245, 183, 0, 0.22);
+
+  box-shadow:
+    0 22px 50px rgba(0, 0, 0, 0.23);
+}
+
+[data-theme="dark"] .about-approach-card > span {
+  color: #f5c84c;
+}
+
+[data-theme="dark"] .about-approach-card h3 {
+  color: #edf5f0;
+}
+
+[data-theme="dark"] .about-approach-card p {
+  color: #91a39a;
+}
+
+
+/* =========================================
+   MISSION
+========================================= */
+
+[data-theme="dark"] .about-mission {
+  background:
+    linear-gradient(
+      135deg,
+      #091b13,
+      #0b2b1e
+    );
+}
+
+[data-theme="dark"] .about-mission-content h2 {
+  color: #f1f7f3;
+}
+
+[data-theme="dark"] .about-mission-content > p {
+  color: #9eafa5;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+[data-theme="dark"] .about-cta {
+  background:
+    linear-gradient(
+      145deg,
+      #10291e,
+      #0d2118
+    );
+
+  border-color: rgba(255, 255, 255, 0.08);
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.18);
+}
+
+[data-theme="dark"] .about-cta h3 {
+  color: #ffffff;
+}
+
+[data-theme="dark"] .about-cta p {
+  color: #91a39a;
+}
+
+[data-theme="dark"] .about-cta-button {
+  background: #f5c84c;
+
+  color: #10261b;
+}
+
+[data-theme="dark"] .about-cta-button:hover {
+  background: #ffd967;
+
+  box-shadow:
+    0 12px 30px rgba(245, 183, 0, 0.18);
+}

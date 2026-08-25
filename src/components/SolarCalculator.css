@@ -1,0 +1,384 @@
+/* ========================================
+   Solar Savings Calculator
+======================================== */
+
+.calculator-section {
+  padding: 110px 0;
+
+  background: var(--color-primary-dark);
+
+  color: var(--color-white);
+}
+
+.calculator-container {
+  width: min(100% - 40px, var(--container-width));
+
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   Heading
+======================================== */
+
+.calculator-heading {
+  max-width: 680px;
+
+  margin-bottom: 50px;
+}
+
+.calculator-heading .section-eyebrow {
+  color: var(--color-secondary);
+}
+
+.calculator-heading h2 {
+  margin: 0;
+
+  color: var(--color-white);
+
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+
+  line-height: 1.08;
+
+  letter-spacing: -0.035em;
+}
+
+.calculator-heading h2 span {
+  display: block;
+
+  color: var(--color-secondary);
+}
+
+.calculator-heading p {
+  max-width: 600px;
+
+  margin-top: 20px;
+
+  color: rgba(255, 255, 255, 0.68);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Calculator Card
+======================================== */
+
+.calculator-card {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: var(--radius-lg);
+
+  background: rgba(255, 255, 255, 0.04);
+}
+
+
+/* ========================================
+   Form
+======================================== */
+
+.calculator-form {
+  padding: 40px;
+
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 25px;
+
+  background: var(--color-white);
+
+  color: var(--color-text);
+}
+
+.form-group {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+}
+
+.form-group label {
+  color: var(--color-navy);
+
+  font-size: 12px;
+
+  font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+
+  height: 48px;
+
+  padding: 0 14px;
+
+  border: 1px solid var(--color-border);
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: var(--color-white);
+
+  color: var(--color-text);
+
+  font-size: 13px;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: var(--color-primary);
+
+  box-shadow:
+    0 0 0 3px rgba(11, 61, 46, 0.08);
+}
+
+.form-group input::placeholder {
+  color: #9ca3af;
+}
+
+
+/* ========================================
+   Input Prefix / Suffix
+======================================== */
+
+.input-with-prefix,
+.input-with-suffix {
+  position: relative;
+}
+
+.input-with-prefix > span {
+  position: absolute;
+
+  left: 14px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: var(--color-primary);
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  pointer-events: none;
+}
+
+.input-with-prefix input {
+  padding-left: 30px;
+}
+
+.input-with-suffix > span {
+  position: absolute;
+
+  right: 14px;
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  color: var(--color-text-light);
+
+  font-size: 11px;
+
+  pointer-events: none;
+}
+
+.input-with-suffix input {
+  padding-right: 65px;
+}
+
+
+/* ========================================
+   Results
+======================================== */
+
+.calculator-results {
+  padding: 40px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+}
+
+.results-header {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 20px;
+
+  padding-bottom: 18px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.results-header > span {
+  color: var(--color-secondary);
+
+  font-size: 11px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.14em;
+}
+
+.results-header small {
+  color: rgba(255, 255, 255, 0.45);
+
+  font-size: 10px;
+}
+
+
+/* ========================================
+   Result Grid
+======================================== */
+
+.result-grid {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 14px;
+
+  margin-top: 25px;
+}
+
+.result-item {
+  min-height: 115px;
+
+  padding: 18px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: space-between;
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.result-item span {
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 10px;
+
+  line-height: 1.5;
+}
+
+.result-item strong {
+  color: var(--color-white);
+
+  font-size: 21px;
+
+  line-height: 1.1;
+}
+
+
+/* ========================================
+   Disclaimer
+======================================== */
+
+.calculator-disclaimer {
+  margin-top: 25px;
+
+  color: rgba(255, 255, 255, 0.45);
+
+  font-size: 10px;
+
+  line-height: 1.6;
+}
+
+
+/* ========================================
+   Tablet
+======================================== */
+
+@media (max-width: 850px) {
+
+  .calculator-section {
+    padding: 85px 0;
+  }
+
+  .calculator-card {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-results {
+    padding: 35px 40px 40px;
+  }
+}
+
+
+/* ========================================
+   Mobile
+======================================== */
+
+@media (max-width: 600px) {
+
+  .calculator-section {
+    padding: 70px 0;
+  }
+
+  .calculator-container {
+    width: min(100% - 30px, var(--container-width));
+  }
+
+  .calculator-heading h2 {
+    font-size: 2.25rem;
+  }
+
+  .calculator-heading p {
+    font-size: 14px;
+  }
+
+  .calculator-form {
+    padding: 25px;
+
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+  .calculator-results {
+    padding: 28px 25px 30px;
+  }
+
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .result-item {
+    min-height: 100px;
+  }
+
+  .results-header {
+    align-items: flex-start;
+
+    flex-direction: column;
+
+    gap: 6px;
+  }
+}

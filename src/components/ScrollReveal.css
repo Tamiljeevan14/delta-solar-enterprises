@@ -1,0 +1,169 @@
+/* =========================================
+   SCROLL REVEAL
+========================================= */
+
+.scroll-reveal {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+
+  opacity: 0;
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+
+  transition-delay: var(--reveal-delay);
+
+  will-change: opacity, transform;
+}
+
+
+/* =========================================
+   BOTTOM → UP
+========================================= */
+
+.scroll-reveal-up {
+  transform: translateY(45px);
+}
+
+
+/* =========================================
+   TOP → DOWN
+========================================= */
+
+.scroll-reveal-down {
+  transform: translateY(-45px);
+}
+
+
+/* =========================================
+   LEFT → RIGHT
+========================================= */
+
+.scroll-reveal-left {
+  transform: translateX(-45px);
+}
+
+
+/* =========================================
+   RIGHT → LEFT
+========================================= */
+
+.scroll-reveal-right {
+  transform: translateX(45px);
+}
+
+
+/* =========================================
+   ZOOM
+========================================= */
+
+.scroll-reveal-zoom {
+  transform: scale(0.92);
+}
+
+
+/* =========================================
+   VISIBLE
+========================================= */
+
+.scroll-reveal-visible {
+  opacity: 1;
+
+  transform:
+    translate3d(0, 0, 0)
+    scale(1);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .scroll-reveal {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /*
+     IMPORTANT:
+     Mobile-la horizontal translate use panna
+     content screen boundary-ku veliya pogalam.
+
+     So left/right animations-a vertical animation-ah
+     change pannrom.
+  */
+
+  .scroll-reveal-up {
+    transform: translateY(25px);
+  }
+
+  .scroll-reveal-down {
+    transform: translateY(-25px);
+  }
+
+  .scroll-reveal-left {
+    transform: translateY(25px);
+  }
+
+  .scroll-reveal-right {
+    transform: translateY(25px);
+  }
+
+  .scroll-reveal-zoom {
+    transform: scale(0.96);
+  }
+
+  .scroll-reveal-visible {
+    transform:
+      translate3d(0, 0, 0)
+      scale(1);
+  }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 380px) {
+
+  .scroll-reveal-up {
+    transform: translateY(18px);
+  }
+
+  .scroll-reveal-down {
+    transform: translateY(-18px);
+  }
+
+  .scroll-reveal-left {
+    transform: translateY(18px);
+  }
+
+  .scroll-reveal-right {
+    transform: translateY(18px);
+  }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .scroll-reveal {
+    opacity: 1;
+
+    transform: none;
+
+    transition: none;
+
+    will-change: auto;
+  }
+
+}

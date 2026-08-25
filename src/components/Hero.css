@@ -1,0 +1,627 @@
+/* ========================================
+   Delta Solar Enterprises
+   Hero Section
+======================================== */
+
+.hero {
+  position: relative;
+  min-height: calc(100vh - 78px);
+
+  display: flex;
+  align-items: center;
+
+  overflow: hidden;
+
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f4f8f5 55%,
+    #eef5f1 100%
+  );
+}
+
+.hero::before {
+  content: "";
+
+  position: absolute;
+
+  width: 500px;
+  height: 500px;
+
+  right: -180px;
+  top: -180px;
+
+  border-radius: 50%;
+
+  background: rgba(245, 183, 0, 0.08);
+}
+
+
+/* ========================================
+   Container
+======================================== */
+
+.hero-container {
+  width: min(100% - 40px, var(--container-width));
+
+  margin: 0 auto;
+
+  padding: 80px 0;
+
+  display: grid;
+
+  grid-template-columns: 1.05fr 0.95fr;
+
+  align-items: center;
+
+  gap: 60px;
+}
+
+
+/* ========================================
+   Content
+======================================== */
+
+.hero-content {
+  max-width: 650px;
+
+  position: relative;
+
+  z-index: 2;
+}
+
+.hero-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 20px;
+
+  color: var(--color-primary);
+
+  font-size: 12px;
+  font-weight: 800;
+
+  letter-spacing: 0.16em;
+}
+
+.hero h1 {
+  max-width: 700px;
+
+  margin: 0;
+
+  color: var(--color-navy);
+
+  /*
+    Reduced slightly from the previous 5rem.
+    This prevents awkward headline wrapping.
+  */
+  font-size: clamp(3rem, 4.2vw, 4.5rem);
+
+  line-height: 1.04;
+
+  letter-spacing: -0.04em;
+}
+
+.hero h1 span {
+  display: block;
+
+  color: var(--color-primary);
+}
+
+.hero-description {
+  max-width: 590px;
+
+  margin-top: 25px;
+
+  color: var(--color-text-light);
+
+  font-size: 17px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Buttons
+======================================== */
+
+.hero-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 32px;
+}
+
+.hero-primary-button,
+.hero-secondary-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 50px;
+
+  padding: 0 22px;
+
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.hero-primary-button {
+  background: var(--color-primary);
+
+  color: var(--color-white);
+}
+
+.hero-primary-button:hover {
+  background: var(--color-primary-dark);
+
+  transform: translateY(-2px);
+}
+
+.hero-secondary-button {
+  border: 1px solid var(--color-border);
+
+  background: var(--color-white);
+
+  color: var(--color-primary);
+}
+
+.hero-secondary-button:hover {
+  border-color: var(--color-primary);
+
+  transform: translateY(-2px);
+}
+
+
+/* ========================================
+   Trust Indicators
+======================================== */
+
+.hero-trust {
+  display: flex;
+
+  align-items: center;
+
+  gap: 30px;
+
+  margin-top: 45px;
+
+  padding-top: 25px;
+
+  border-top: 1px solid var(--color-border);
+}
+
+.hero-trust div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 4px;
+}
+
+.hero-trust strong {
+  color: var(--color-navy);
+
+  font-size: 14px;
+}
+
+.hero-trust span {
+  color: var(--color-text-light);
+
+  font-size: 11px;
+}
+
+
+/* ========================================
+   Solar Visual
+======================================== */
+
+.hero-visual {
+  position: relative;
+
+  min-height: 500px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* ========================================
+   Sun
+======================================== */
+
+.sun {
+  position: absolute;
+
+  width: 145px;
+  height: 145px;
+
+  top: 30px;
+  right: 50px;
+
+  border-radius: 50%;
+
+  background: #f5b700;
+
+  box-shadow:
+    0 0 0 18px rgba(245, 183, 0, 0.08),
+    0 0 0 38px rgba(245, 183, 0, 0.04);
+}
+
+
+/* ========================================
+   Solar Panel
+======================================== */
+
+.solar-panel {
+  position: relative;
+
+  width: 430px;
+  height: 280px;
+
+  transform:
+    perspective(700px)
+    rotateX(55deg)
+    rotateZ(-8deg);
+
+  border: 10px solid #18344d;
+
+  border-radius: 8px;
+
+  background: #12304a;
+
+  box-shadow:
+    25px 30px 45px rgba(15, 39, 66, 0.25);
+}
+
+.panel-grid {
+  width: 100%;
+  height: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+
+  gap: 3px;
+
+  padding: 3px;
+
+  background: #0b2236;
+}
+
+.panel-grid span {
+  background: linear-gradient(
+    135deg,
+    #2f6684,
+    #123c59
+  );
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+
+/* ========================================
+   Ground Shadow
+======================================== */
+
+.hero-ground {
+  position: absolute;
+
+  bottom: 30px;
+
+  width: 480px;
+  height: 90px;
+
+  border-radius: 50%;
+
+  background: rgba(11, 61, 46, 0.09);
+
+  filter: blur(2px);
+}
+
+
+/* ========================================
+   Energy Badge
+======================================== */
+
+.energy-badge {
+  position: absolute;
+
+  right: 10px;
+  bottom: 70px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  padding: 15px 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+
+  border-radius: 12px;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  box-shadow: var(--shadow-md);
+
+  backdrop-filter: blur(10px);
+}
+
+.energy-icon {
+  width: 38px;
+  height: 38px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: rgba(245, 183, 0, 0.15);
+
+  color: var(--color-secondary);
+
+  font-size: 20px;
+}
+
+.energy-badge div {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+}
+
+.energy-badge strong {
+  color: var(--color-navy);
+
+  font-size: 13px;
+}
+
+.energy-badge small {
+  color: var(--color-text-light);
+
+  font-size: 10px;
+}
+
+
+/* ========================================
+   Tablet
+======================================== */
+
+@media (max-width: 900px) {
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+
+    padding: 70px 0;
+
+    gap: 40px;
+  }
+
+  .hero-content {
+    max-width: 700px;
+  }
+
+  .hero-visual {
+    min-height: 430px;
+  }
+}
+
+
+/* ========================================
+   Mobile
+======================================== */
+
+@media (max-width: 600px) {
+
+  .hero-container {
+    width: min(100% - 30px, var(--container-width));
+
+    padding: 55px 0;
+  }
+
+  .hero-eyebrow {
+    font-size: 10px;
+
+    letter-spacing: 0.12em;
+  }
+
+  .hero h1 {
+    max-width: 100%;
+
+    font-size: 2.7rem;
+
+    line-height: 1.05;
+  }
+
+  .hero-description {
+    font-size: 15px;
+
+    line-height: 1.65;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .hero-primary-button,
+  .hero-secondary-button {
+    width: 100%;
+  }
+
+  .hero-trust {
+    gap: 15px;
+
+    justify-content: space-between;
+  }
+
+  .hero-trust strong {
+    font-size: 12px;
+  }
+
+  .hero-trust span {
+    font-size: 9px;
+  }
+
+  .hero-visual {
+    min-height: 340px;
+  }
+
+  .solar-panel {
+    width: 300px;
+
+    height: 195px;
+  }
+
+  .sun {
+    width: 95px;
+    height: 95px;
+
+    right: 10px;
+    top: 15px;
+  }
+
+  .hero-ground {
+    width: 330px;
+
+    bottom: 25px;
+  }
+
+  .energy-badge {
+    right: 0;
+
+    bottom: 45px;
+
+    padding: 11px 13px;
+  }
+}
+
+.hero-visual {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 500px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 650px;
+  height: 500px;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 24px;
+}
+
+@media (max-width: 768px) {
+  .hero-visual {
+    min-height: auto;
+    margin-top: 40px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 360px;
+    border-radius: 18px;
+  }
+}
+
+/* =========================================
+   HERO IMAGE
+========================================= */
+
+.hero-visual {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 500px;
+}
+
+.hero-image {
+  width: 100%;
+  max-width: 650px;
+  height: 500px;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 24px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+  .hero-visual {
+    min-height: auto;
+    margin-top: 40px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 360px;
+    border-radius: 18px;
+  }
+}
+
+/* =========================================
+   MOBILE HERO IMAGE POLISH
+========================================= */
+
+@media (max-width: 768px) {
+  .hero-visual {
+    width: 100%;
+    margin-top: 35px;
+    padding-bottom: 20px;
+  }
+
+  .hero-image {
+    width: 100%;
+    height: 320px;
+    max-width: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    border-radius: 18px;
+  }
+
+  .energy-badge {
+    right: 12px;
+    bottom: 30px;
+  }
+}

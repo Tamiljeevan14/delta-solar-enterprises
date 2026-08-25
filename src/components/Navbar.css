@@ -1,0 +1,799 @@
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+
+  background: var(--theme-navbar-bg);
+
+  border-bottom: 1px solid var(--color-border);
+
+  backdrop-filter: blur(14px);
+
+  transition:
+    box-shadow 0.3s ease,
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.navbar-container {
+  width: min(100% - 40px, var(--container-width));
+
+  min-height: 78px;
+
+  margin: 0 auto;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  gap: 28px;
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.navbar-logo {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  flex-shrink: 0;
+
+  color: var(--color-primary);
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
+}
+
+.navbar-logo:hover {
+  transform: translateY(-1px);
+
+  opacity: 0.92;
+}
+
+
+/* =========================================
+   LOGO IMAGE
+========================================= */
+
+.navbar-logo-mark {
+  width: 52px;
+  height: 52px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  flex-shrink: 0;
+
+  border-radius: 10px;
+
+  background: var(--color-primary);
+
+  transition:
+    transform 0.3s ease,
+    background 0.3s ease;
+}
+
+.navbar-logo:hover .navbar-logo-mark {
+  transform: scale(1.04);
+
+  background: var(--color-primary-dark);
+}
+
+.navbar-logo-mark img {
+  width: 100%;
+  height: 100%;
+
+  max-width: 100%;
+  max-height: 100%;
+
+  display: block;
+
+  object-fit: contain;
+}
+
+
+/* =========================================
+   LOGO TEXT
+========================================= */
+
+.navbar-logo-text {
+  display: flex;
+
+  flex-direction: column;
+
+  line-height: 1;
+}
+
+.navbar-logo-text strong {
+  color: var(--color-primary);
+
+  font-size: 18px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.08em;
+
+  white-space: nowrap;
+
+  transition: color 0.3s ease;
+}
+
+.navbar-logo-text small {
+  display: block;
+
+  margin-top: 5px;
+
+  color: var(--color-text-light);
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.14em;
+
+  white-space: nowrap;
+
+  transition: color 0.3s ease;
+}
+
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.navbar-links {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  gap: 22px;
+
+  flex: 1;
+}
+
+.nav-link {
+  position: relative;
+
+  color: var(--color-text);
+
+  font-size: 13px;
+
+  font-weight: 500;
+
+  white-space: nowrap;
+
+  text-decoration: none;
+
+  transition:
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.nav-link:hover {
+  color: var(--color-primary);
+
+  transform: translateY(-1px);
+}
+
+.nav-link.active {
+  color: var(--color-primary);
+
+  font-weight: 600;
+}
+
+
+/* =========================================
+   ACTIVE UNDERLINE
+========================================= */
+
+.nav-link.active::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+
+  bottom: -9px;
+
+  height: 2px;
+
+  border-radius: 999px;
+
+  background: var(--color-secondary);
+
+  transform-origin: center;
+
+  animation: navActiveLine 0.3s ease;
+}
+
+@keyframes navActiveLine {
+
+  from {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+
+}
+
+
+/* =========================================
+   NAVBAR ACTIONS
+========================================= */
+
+.navbar-actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  flex-shrink: 0;
+}
+
+
+/* =========================================
+   THEME TOGGLE
+========================================= */
+
+.theme-toggle {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 7px;
+
+  min-height: 40px;
+
+  padding: 8px 11px;
+
+  border: 1px solid var(--theme-toggle-border);
+
+  border-radius: 999px;
+
+  background: var(--theme-toggle-bg);
+
+  color: var(--theme-toggle-text);
+
+  cursor: pointer;
+
+  font-family: inherit;
+
+  font-size: 11px;
+
+  font-weight: 750;
+
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease,
+    color 0.3s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-2px);
+
+  background: var(--theme-toggle-hover);
+
+  box-shadow:
+    0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.theme-toggle svg {
+  flex-shrink: 0;
+
+  color: var(--color-secondary-dark);
+
+  transition:
+    transform 0.35s ease,
+    color 0.3s ease;
+}
+
+.theme-toggle:hover svg {
+  transform: rotate(18deg) scale(1.08);
+}
+
+
+/* Desktop theme button */
+
+.desktop-theme-toggle {
+  min-width: 72px;
+}
+
+
+/* Mobile theme button */
+
+.mobile-theme-toggle {
+  display: none;
+}
+
+
+/* =========================================
+   DESKTOP CTA
+========================================= */
+
+.navbar-cta {
+  flex-shrink: 0;
+
+  padding: 13px 20px;
+
+  border-radius: 8px;
+
+  background: var(--color-primary);
+
+  color: var(--color-white);
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  text-decoration: none;
+
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.navbar-cta:hover {
+  background: var(--color-primary-dark);
+
+  transform: translateY(-2px);
+
+  box-shadow: var(--shadow-sm);
+}
+
+
+/* =========================================
+   MOBILE MENU BUTTON
+========================================= */
+
+.menu-toggle {
+  display: none;
+
+  width: 42px;
+  height: 42px;
+
+  padding: 0;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: var(--color-background-soft);
+
+  cursor: pointer;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-direction: column;
+
+  gap: 5px;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.menu-toggle:hover {
+  background: var(--theme-menu-hover);
+
+  transform: translateY(-1px);
+}
+
+.menu-toggle span {
+  width: 20px;
+  height: 2px;
+
+  display: block;
+
+  background: var(--color-primary);
+
+  border-radius: 10px;
+
+  transition:
+    transform 0.3s ease,
+    opacity 0.25s ease,
+    background 0.3s ease;
+}
+
+
+/* =========================================
+   HAMBURGER → X
+========================================= */
+
+.menu-toggle.active span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.active span:nth-child(2) {
+  opacity: 0;
+
+  transform: scaleX(0);
+}
+
+.menu-toggle.active span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+
+/* =========================================
+   MOBILE QUOTE
+========================================= */
+
+.mobile-quote-button {
+  display: none;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+
+  .navbar-container {
+    gap: 18px;
+  }
+
+  .navbar-links {
+    gap: 14px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+  }
+
+  .navbar-logo-text strong {
+    font-size: 16px;
+  }
+
+  .desktop-theme-toggle {
+    min-width: 42px;
+
+    width: 42px;
+
+    padding: 8px;
+  }
+
+  .theme-toggle-label {
+    display: none;
+  }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+  .navbar-container {
+    min-height: 70px;
+  }
+
+  .navbar-actions {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .navbar-links {
+    position: absolute;
+
+    top: 70px;
+
+    left: 0;
+    right: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    justify-content: flex-start;
+
+    gap: 0;
+
+    padding: 15px 20px 20px;
+
+    flex: none;
+
+    background: var(--theme-mobile-menu-bg);
+
+    border-bottom: 1px solid var(--color-border);
+
+    box-shadow: var(--shadow-md);
+
+    opacity: 0;
+
+    visibility: hidden;
+
+    transform: translateY(-12px);
+
+    pointer-events: none;
+
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease,
+      visibility 0.3s ease,
+      background 0.3s ease;
+  }
+
+  .navbar-links.open {
+    opacity: 1;
+
+    visibility: visible;
+
+    transform: translateY(0);
+
+    pointer-events: auto;
+  }
+
+
+  /* Mobile links */
+
+  .nav-link {
+    width: 100%;
+
+    padding: 13px 5px;
+
+    font-size: 14px;
+
+    opacity: 0;
+
+    transform: translateX(-12px);
+
+    transition:
+      color 0.2s ease,
+      opacity 0.3s ease,
+      transform 0.3s ease;
+  }
+
+  .navbar-links.open .nav-link {
+    opacity: 1;
+
+    transform: translateX(0);
+  }
+
+
+  /* Stagger */
+
+  .navbar-links.open .nav-link:nth-child(1) {
+    transition-delay: 0.04s;
+  }
+
+  .navbar-links.open .nav-link:nth-child(2) {
+    transition-delay: 0.08s;
+  }
+
+  .navbar-links.open .nav-link:nth-child(3) {
+    transition-delay: 0.12s;
+  }
+
+  .navbar-links.open .nav-link:nth-child(4) {
+    transition-delay: 0.16s;
+  }
+
+  .navbar-links.open .nav-link:nth-child(5) {
+    transition-delay: 0.20s;
+  }
+
+  .navbar-links.open .nav-link:nth-child(6) {
+    transition-delay: 0.24s;
+  }
+
+  .navbar-links.open .nav-link:nth-child(7) {
+    transition-delay: 0.28s;
+  }
+
+  .navbar-links.open .nav-link:nth-child(8) {
+    transition-delay: 0.32s;
+  }
+
+  .nav-link.active::after {
+    display: none;
+  }
+
+
+  /* =========================================
+     MOBILE THEME TOGGLE
+  ========================================= */
+
+  .mobile-theme-toggle {
+    display: flex;
+
+    width: 100%;
+
+    margin-top: 12px;
+
+    padding: 12px 14px;
+
+    justify-content: flex-start;
+
+    border-radius: 9px;
+
+    opacity: 0;
+
+    transform: translateY(8px);
+
+    transition:
+      opacity 0.3s ease 0.34s,
+      transform 0.3s ease 0.34s,
+      background 0.3s ease,
+      border-color 0.3s ease,
+      color 0.3s ease;
+  }
+
+  .navbar-links.open .mobile-theme-toggle {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+  .mobile-theme-toggle span {
+    display: inline;
+  }
+
+
+  /* Mobile quote */
+
+  .mobile-quote-button {
+    display: block;
+
+    width: 100%;
+
+    margin-top: 10px;
+
+    padding: 13px;
+
+    border-radius: 8px;
+
+    background: var(--color-primary);
+
+    color: var(--color-white);
+
+    text-align: center;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    opacity: 0;
+
+    transform: translateY(8px);
+
+    transition:
+      opacity 0.3s ease 0.42s,
+      transform 0.3s ease 0.42s,
+      background 0.2s ease;
+  }
+
+  .navbar-links.open .mobile-quote-button {
+    opacity: 1;
+
+    transform: translateY(0);
+  }
+
+  .mobile-quote-button:hover {
+    background: var(--color-primary-dark);
+  }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .navbar-container {
+    width: min(92%, var(--container-width));
+  }
+
+  .navbar-logo-mark {
+    width: 42px;
+    height: 42px;
+  }
+
+  .navbar-logo-text strong {
+    font-size: 15px;
+
+    letter-spacing: 0.06em;
+  }
+
+  .navbar-logo-text small {
+    font-size: 7px;
+  }
+
+}
+
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 420px) {
+
+  .navbar-logo-text strong {
+    font-size: 13px;
+  }
+
+  .navbar-logo-text small {
+    font-size: 6px;
+  }
+
+  .navbar-logo-mark {
+    width: 38px;
+    height: 38px;
+  }
+
+}
+
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .navbar,
+  .navbar-logo,
+  .navbar-logo-mark,
+  .nav-link,
+  .navbar-cta,
+  .menu-toggle,
+  .menu-toggle span,
+  .navbar-links,
+  .mobile-quote-button,
+  .theme-toggle {
+    transition: none;
+    animation: none;
+  }
+
+}

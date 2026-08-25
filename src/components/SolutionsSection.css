@@ -1,0 +1,371 @@
+/* ========================================
+   Solar Solutions Section
+======================================== */
+
+.solutions-section {
+  padding: 110px 0;
+
+  background: var(--color-background);
+}
+
+.solutions-container {
+  width: min(100% - 40px, var(--container-width));
+
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   Section Heading
+======================================== */
+
+.section-heading {
+  max-width: 700px;
+
+  margin-bottom: 55px;
+}
+
+.section-eyebrow {
+  display: inline-block;
+
+  margin-bottom: 16px;
+
+  color: var(--color-primary);
+
+  font-size: 11px;
+  font-weight: 800;
+
+  letter-spacing: 0.16em;
+}
+
+.section-heading h2 {
+  margin: 0;
+
+  color: var(--color-navy);
+
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+
+  line-height: 1.08;
+
+  letter-spacing: -0.035em;
+}
+
+.section-heading h2 span {
+  display: block;
+
+  color: var(--color-primary);
+}
+
+.section-heading p {
+  max-width: 620px;
+
+  margin-top: 20px;
+
+  color: var(--color-text-light);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Solutions Grid
+======================================== */
+
+.solutions-grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+
+  gap: 18px;
+}
+
+
+/* ========================================
+   Solution Card
+======================================== */
+
+.solution-card {
+  position: relative;
+
+  min-height: 320px;
+
+  padding: 28px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  background: var(--color-white);
+
+  border: 1px solid var(--color-border);
+
+  border-radius: var(--radius-md);
+
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+.solution-card::before {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 3px;
+
+  background: var(--color-secondary);
+
+  transform: scaleX(0);
+
+  transform-origin: left;
+
+  transition: transform 0.25s ease;
+}
+
+.solution-card:hover {
+  transform: translateY(-6px);
+
+  border-color: rgba(11, 61, 46, 0.18);
+
+  box-shadow: var(--shadow-md);
+}
+
+.solution-card:hover::before {
+  transform: scaleX(1);
+}
+
+
+/* ========================================
+   Card Top
+======================================== */
+
+.solution-card-top {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.solution-number {
+  color: var(--color-text-light);
+
+  font-size: 11px;
+  font-weight: 700;
+
+  letter-spacing: 0.1em;
+}
+
+.solution-arrow {
+  width: 34px;
+  height: 34px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 50%;
+
+  background: var(--color-background-soft);
+
+  color: var(--color-primary);
+
+  font-size: 17px;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.solution-card:hover .solution-arrow {
+  background: var(--color-primary);
+
+  color: var(--color-white);
+
+  transform: rotate(8deg);
+}
+
+
+/* ========================================
+   Icon
+======================================== */
+
+.solution-icon {
+  width: 50px;
+  height: 50px;
+
+  margin-top: 35px;
+
+  display: grid;
+
+  place-items: center;
+
+  border-radius: 12px;
+
+  background: rgba(245, 183, 0, 0.12);
+
+  color: var(--color-secondary);
+
+  font-size: 23px;
+}
+
+
+/* ========================================
+   Card Content
+======================================== */
+
+.solution-card h3 {
+  margin-top: 22px;
+
+  color: var(--color-navy);
+
+  font-size: 20px;
+
+  line-height: 1.2;
+}
+
+.solution-card p {
+  margin-top: 12px;
+
+  color: var(--color-text-light);
+
+  font-size: 13px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Learn More
+======================================== */
+
+.solution-link {
+  margin-top: auto;
+
+  padding-top: 22px;
+
+  display: inline-flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: var(--color-primary);
+
+  font-size: 13px;
+
+  font-weight: 700;
+}
+
+.solution-link span {
+  transition: transform 0.2s ease;
+}
+
+.solution-link:hover span {
+  transform: translateX(4px);
+}
+
+
+/* ========================================
+   Featured Last Card
+======================================== */
+
+.solution-card:last-child {
+  background: var(--color-primary);
+
+  border-color: var(--color-primary);
+}
+
+.solution-card:last-child .solution-number,
+.solution-card:last-child h3,
+.solution-card:last-child p {
+  color: var(--color-white);
+}
+
+.solution-card:last-child p {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.solution-card:last-child .solution-arrow {
+  background: rgba(255, 255, 255, 0.1);
+
+  color: var(--color-secondary);
+}
+
+.solution-card:last-child .solution-icon {
+  background: rgba(245, 183, 0, 0.15);
+
+  color: var(--color-secondary);
+}
+
+.solution-card:last-child .solution-link {
+  color: var(--color-secondary);
+}
+
+
+/* ========================================
+   Tablet
+======================================== */
+
+@media (max-width: 950px) {
+
+  .solutions-section {
+    padding: 85px 0;
+  }
+
+  .solutions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+
+/* ========================================
+   Mobile
+======================================== */
+
+@media (max-width: 600px) {
+
+  .solutions-section {
+    padding: 70px 0;
+  }
+
+  .solutions-container {
+    width: min(100% - 30px, var(--container-width));
+  }
+
+  .section-heading {
+    margin-bottom: 40px;
+  }
+
+  .section-heading h2 {
+    font-size: 2.25rem;
+  }
+
+  .section-heading p {
+    font-size: 14px;
+  }
+
+  .solutions-grid {
+    grid-template-columns: 1fr;
+
+    gap: 14px;
+  }
+
+  .solution-card {
+    min-height: 290px;
+
+    padding: 24px;
+  }
+
+}

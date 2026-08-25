@@ -1,0 +1,167 @@
+/* =========================================
+   FLOATING CONTACT BUTTONS
+========================================= */
+
+.floating-contact {
+  position: fixed;
+
+  right: 22px;
+  bottom: 22px;
+
+  z-index: 999;
+
+  display: flex;
+  flex-direction: column;
+
+  gap: 10px;
+}
+
+
+/* =========================================
+   BUTTON
+========================================= */
+
+.floating-contact-button {
+  display: flex;
+
+  align-items: center;
+
+  gap: 9px;
+
+  min-width: 112px;
+
+  padding: 11px 15px;
+
+  border-radius: 999px;
+
+  color: #ffffff;
+
+  font-size: 0.8rem;
+
+  font-weight: 700;
+
+  text-decoration: none;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.16);
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    filter 0.25s ease;
+}
+
+.floating-contact-button:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 12px 30px rgba(0, 0, 0, 0.22);
+
+  filter: brightness(1.05);
+}
+
+
+/* =========================================
+   ICON
+========================================= */
+
+.floating-contact-icon {
+  width: 28px;
+  height: 28px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.18);
+
+  font-size: 0.95rem;
+}
+
+
+/* =========================================
+   WHATSAPP
+========================================= */
+
+.floating-whatsapp {
+  background: #25d366;
+}
+
+
+/* =========================================
+   CALL
+========================================= */
+
+.floating-call {
+  background: var(--color-primary);
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.floating-contact-label {
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .floating-contact {
+    right: 14px;
+
+    bottom: 16px;
+
+    gap: 8px;
+  }
+
+  .floating-contact-button {
+    min-width: auto;
+
+    width: 46px;
+    height: 46px;
+
+    padding: 0;
+
+    justify-content: center;
+
+    border-radius: 50%;
+  }
+
+  .floating-contact-icon {
+    width: 100%;
+    height: 100%;
+
+    background: transparent;
+
+    font-size: 1.1rem;
+  }
+
+  .floating-contact-label {
+    display: none;
+  }
+
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .floating-contact-button {
+    transition: none;
+  }
+
+}

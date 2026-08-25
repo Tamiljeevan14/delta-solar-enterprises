@@ -1,0 +1,301 @@
+/* ========================================
+   How It Works / Process Section
+======================================== */
+
+.process-section {
+  padding: 110px 0;
+
+  background: var(--color-white);
+}
+
+.process-container {
+  width: min(100% - 40px, var(--container-width));
+
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   Heading
+======================================== */
+
+.process-heading {
+  max-width: 700px;
+
+  margin-bottom: 70px;
+}
+
+.process-heading h2 {
+  margin: 0;
+
+  color: var(--color-navy);
+
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+
+  line-height: 1.08;
+
+  letter-spacing: -0.035em;
+}
+
+.process-heading h2 span {
+  display: block;
+
+  color: var(--color-primary);
+}
+
+.process-heading p {
+  max-width: 620px;
+
+  margin-top: 20px;
+
+  color: var(--color-text-light);
+
+  font-size: 16px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Timeline
+======================================== */
+
+.process-timeline {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns: repeat(6, 1fr);
+
+  gap: 0;
+}
+
+
+/* ========================================
+   Step
+======================================== */
+
+.process-step {
+  position: relative;
+
+  padding-right: 25px;
+}
+
+.process-step:last-child {
+  padding-right: 0;
+}
+
+
+/* ========================================
+   Number
+======================================== */
+
+.process-step-number {
+  position: relative;
+
+  z-index: 2;
+
+  width: 52px;
+  height: 52px;
+
+  display: grid;
+
+  place-items: center;
+
+  border: 1px solid var(--color-primary);
+
+  border-radius: 50%;
+
+  background: var(--color-white);
+
+  color: var(--color-primary);
+
+  font-size: 12px;
+
+  font-weight: 800;
+
+  letter-spacing: 0.05em;
+}
+
+.process-step:first-child .process-step-number {
+  background: var(--color-primary);
+
+  color: var(--color-white);
+}
+
+
+/* ========================================
+   Connector
+======================================== */
+
+.process-connector {
+  position: absolute;
+
+  top: 26px;
+
+  left: 52px;
+
+  width: calc(100% - 52px);
+
+  height: 1px;
+
+  background: var(--color-border);
+
+  z-index: 1;
+}
+
+
+/* ========================================
+   Content
+======================================== */
+
+.process-step-content {
+  padding-top: 25px;
+
+  padding-right: 10px;
+}
+
+.process-step-content h3 {
+  color: var(--color-navy);
+
+  font-size: 17px;
+
+  line-height: 1.25;
+}
+
+.process-step-content p {
+  margin-top: 10px;
+
+  color: var(--color-text-light);
+
+  font-size: 12px;
+
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   Hover
+======================================== */
+
+.process-step:hover .process-step-number {
+  background: var(--color-secondary);
+
+  border-color: var(--color-secondary);
+
+  color: var(--color-primary-dark);
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+
+/* ========================================
+   Tablet
+======================================== */
+
+@media (max-width: 1000px) {
+
+  .process-section {
+    padding: 85px 0;
+  }
+
+  .process-timeline {
+    grid-template-columns: repeat(3, 1fr);
+
+    row-gap: 55px;
+  }
+
+  .process-step {
+    padding-right: 25px;
+  }
+
+  .process-step:nth-child(3) {
+    padding-right: 0;
+  }
+
+  .process-step:nth-child(3) .process-connector,
+  .process-step:nth-child(6) .process-connector {
+    display: none;
+  }
+}
+
+
+/* ========================================
+   Mobile
+======================================== */
+
+@media (max-width: 650px) {
+
+  .process-section {
+    padding: 70px 0;
+  }
+
+  .process-container {
+    width: min(100% - 30px, var(--container-width));
+  }
+
+  .process-heading {
+    margin-bottom: 45px;
+  }
+
+  .process-heading h2 {
+    font-size: 2.25rem;
+  }
+
+  .process-heading p {
+    font-size: 14px;
+  }
+
+  .process-timeline {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 0;
+  }
+
+  .process-step {
+    min-height: 145px;
+
+    padding: 0 0 35px 75px;
+  }
+
+  .process-step:last-child {
+    min-height: auto;
+
+    padding-bottom: 0;
+  }
+
+  .process-step-number {
+    position: absolute;
+
+    left: 0;
+    top: 0;
+
+    width: 50px;
+    height: 50px;
+  }
+
+  .process-connector {
+    top: 50px;
+    left: 25px;
+
+    width: 1px;
+    height: calc(100% - 35px);
+  }
+
+  .process-step-content {
+    padding: 5px 0 0;
+  }
+
+  .process-step-content h3 {
+    font-size: 16px;
+  }
+
+  .process-step-content p {
+    font-size: 13px;
+  }
+}
