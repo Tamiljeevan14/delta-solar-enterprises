@@ -4,14 +4,14 @@ import { Link } from "react-router-dom";
 import ScrollReveal from "../components/ScrollReveal";
 import SEO from "../components/SEO";
 
-import residentialImage from "../assets/Projects/residential.jpeg";
-import commercialImage from "../assets/Projects/commercial.jpg";
-import industrialImage from "../assets/Projects/industrial.jpg";
-import agriculturalImage from "../assets/Projects/agricultural.jpg";
-import solarFencingImage from "../assets/Projects/solar-fencing.jpg";
-import epcSolarPowerPlantImage from "../assets/Projects/epc-solar-power-plant.jpg";
-import solarStreetLightsImage from "../assets/Projects/solar-street-lights.jpg";
-import hybridSolarImage from "../assets/Projects/hybrid-solar.jpg";
+import residentialImage from "../assets/projects/residential.jpeg";
+import commercialImage from "../assets/projects/commercial.jpg";
+import industrialImage from "../assets/projects/industrial.jpg";
+import agriculturalImage from "../assets/projects/agricultural.jpg";
+import solarFencingImage from "../assets/projects/solar-fencing.jpg";
+import epcSolarPowerPlantImage from "../assets/projects/epc-solar-power-plant.jpg";
+import solarStreetLightsImage from "../assets/projects/solar-street-lights.jpg";
+import hybridSolarImage from "../assets/projects/hybrid-solar.jpg";
 
 import "./Projects.css";
 
